@@ -1,13 +1,13 @@
-<strong>Typed Framework Concept</string>
+<strong>Concept</string>
 * []()
 
-<strong>Typed Framework Guides</string>
+<strong>Guides</string>
 * []()
 
-<strong>Typed Framework Documentation</string>
+<strong>Documentation</string>
 * []()
  
-<strong>Typed Framework Roadmap</string>
+<strong>Roadmap</string>
 * [Roadmap](https://github.com/typed-project/typed-framework/wiki/Roadmap)
 
 
