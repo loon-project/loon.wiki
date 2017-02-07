@@ -1,5 +1,6 @@
 * Webpack support
-* TypedAutoConfiguration
+* TypedAutoConfiguration decorator
+* TypedApplicationInitializer class
 * typed db:[migrate|rollback]
 * typed server
 
